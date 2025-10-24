@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:background="?attr/selectableItemBackground"> <RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tv_fecha_hora"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        tools:text="Fecha Registro: 20/10/2023\nHora Registro: 15:00" />
+
+    <TextView
+        android:id="@+id/tv_paciente_nombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/tv_fecha_hora"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        tools:text="Paciente:\nDiana Vera Ventura" />
+
+    <LinearLayout
+        android:id="@+id/layout_datos_fila1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/tv_paciente_nombre"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tv_edad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginEnd="16dp"
+            tools:text="Edad:\n32" />
+
+        <TextView
+            android:id="@+id/tv_altura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            tools:text="Altura:\n1.50 m" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_presion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/layout_datos_fila1"
+        android:layout_marginTop="4dp"
+        android:textSize="14sp"
+        tools:text="Presión Arterial: 120/80 mm Hg" />
+
+    <TextView
+        android:id="@+id/tv_comentarios_resumen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_presion"
+        android:layout_marginTop="4dp"
+        android:textSize="14sp"
+        tools:text="Comentarios: Me sentí un poco cansado" />
+
+</RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/listDivider" />
+
+</LinearLayout>
